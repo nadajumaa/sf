@@ -191,4 +191,4 @@ This project gratefully acknowledges financial [support](https://www.r-consortiu
 <!--
 <img src="http://pebesma.staff.ifgi.de/RConsortium_Horizontal_Pantone.png" width="300">
 -->
-
+<!-- Practice contribution: learning collaborative GitHub workflows -->
